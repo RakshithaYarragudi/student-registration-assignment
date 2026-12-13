@@ -47,3 +47,4 @@ Because the form uses PHP, host the folder on a PHP-capable host such as Infinit
 
 ## Data handling
 This is a classroom demonstration. Successful submissions are displayed in the browser and are not saved to a database. Do not use sensitive personal data during public demonstrations.
+Deployed Link:https://student-registration-assignment.onrender.com
