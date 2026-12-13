@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Registration | Application Portal</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script><script src="script.js" defer></script>
+</head><body>
+<header class="header"><div class="brand">CAMPUS<span>FORM</span></div><div class="header-note">STUDENT APPLICATION PORTAL</div></header>
+<main class="layout">
+  <aside class="side-intro"><span class="pill">ADMISSIONS / 2026–27</span><h1>Your next chapter starts here.</h1><p>Complete the student registration form with accurate information. Fields marked with an asterisk are required.</p>
+    <div class="side-points"><div><b>01</b><span>Enter personal details</span></div><div><b>02</b><span>Add academic information</span></div><div><b>03</b><span>Review and submit</span></div></div>
+    <p class="side-foot">A simple academic demonstration of HTML, CSS, JavaScript, jQuery and PHP.</p>
+  </aside>
+  <section class="form-area">
+    <div class="form-heading"><div><p class="eyebrow">REGISTRATION FORM</p><h2>Applicant information</h2></div><span class="required-label">* Required</span></div>
+    <form id="registrationForm" action="submit.php" method="POST" novalidate>
+      <fieldset><legend>Personal details</legend><div class="grid">
+        <div class="field"><label for="fullName">Full name <em>*</em></label><input id="fullName" name="fullName" type="text" maxlength="60" autocomplete="name" placeholder="e.g. Ananya Rao" required><small class="error" id="fullNameError"></small></div>
+        <div class="field"><label for="email">Email address <em>*</em></label><input id="email" name="email" type="email" maxlength="100" autocomplete="email" placeholder="name@example.com" required><small class="error" id="emailError"></small></div>
+        <div class="field"><label for="phone">Mobile number <em>*</em></label><input id="phone" name="phone" type="tel" inputmode="numeric" maxlength="10" placeholder="10-digit mobile number" required><small class="hint">Indian mobile number starting with 6, 7, 8 or 9.</small><small class="error" id="phoneError"></small></div>
+        <div class="field"><label for="dob">Date of birth <em>*</em></label><input id="dob" name="dob" type="date" required><small class="error" id="dobError"></small></div>
+        <div class="field"><label for="gender">Gender <em>*</em></label><select id="gender" name="gender" required><option value="">Choose an option</option><option>Female</option><option>Male</option><option>Other</option><option>Prefer not to say</option></select><small class="error" id="genderError"></small></div>
+        <div class="field"><label for="course">Course applied for <em>*</em></label><select id="course" name="course" required><option value="">Choose a course</option><option>Computer Science and Engineering</option><option>Information Science and Engineering</option><option>Electronics and Communication Engineering</option><option>Mechanical Engineering</option><option>Civil Engineering</option><option>Other</option></select><small class="error" id="courseError"></small></div>
+        <div class="field wide"><label for="address">Residential address <em>*</em></label><textarea id="address" name="address" rows="3" maxlength="300" placeholder="House number, street, city and PIN code" required></textarea><small class="error" id="addressError"></small></div>
+      </div></fieldset>
+      <fieldset><legend>Academic details</legend><div class="grid">
+        <div class="field"><label for="qualification">Highest qualification <em>*</em></label><select id="qualification" name="qualification" required><option value="">Choose qualification</option><option>SSLC</option><option>PUC / 12th</option><option>Diploma</option><option>Undergraduate</option><option>Postgraduate</option><option>Other</option></select><small class="error" id="qualificationError"></small></div>
+        <div class="field"><label for="score">Percentage / CGPA</label><input id="score" name="score" type="number" min="0" max="100" step="0.01" placeholder="Optional: 0 to 100"><small class="hint">Optional; enter a percentage or CGPA value.</small><small class="error" id="scoreError"></small></div>
+      </div></fieldset>
+      <div class="declaration"><label><input type="checkbox" id="declaration" name="declaration" value="yes"><span>I declare that the information provided is correct to the best of my knowledge. <em>*</em></span></label><small class="error" id="declarationError"></small></div>
+      <div class="actions"><button type="reset" class="btn secondary" id="resetButton">Reset form</button><button type="submit" class="btn primary">Submit application <span>→</span></button></div>
+      <p class="privacy">Academic demonstration only. Submitted details are displayed on the result page and are not saved to a database.</p>
+    </form>
+  </section>
+</main><footer>STUDENT REGISTRATION APPLICATION <span>·</span> WEB PROGRAMMING ASSIGNMENT 2</footer>
+</body></html>
